@@ -29,7 +29,7 @@ Tanya dulu: **kalau satu berubah, apakah yang lain harus ikut berubah karena ala
 Base class ditaruh terakhir karena paling sulit dilepas: setiap perubahan di atas mengenai semua turunannya.
 
 ## Quality gate
-- Gate biasanya menilai **kode baru**. Rapikan yang disentuh, jangan menyeret file lain hanya demi angka.
+- Gate bawaan "Sonar way" menilai **kode baru**: tanpa temuan baru, hotspot ditinjau, coverage ≥ 80%, duplikasi ≤ 3%. Gate kantor bisa berbeda, jadi cek dulu. Rapikan yang disentuh, jangan menyeret file lain hanya demi angka.
 - Coverage: uji cabang yang berisiko (gagal, kosong, batas). Test tanpa `expect` menaikkan angka tapi tidak menjaga apa-apa.
 - Salah tangkap (*false positive*) ditandai di Sonar dengan alasan oleh orang yang berwenang, bukan dimatikan dari kode.
 - Hook pre-commit lambat atau gagal → `lint-staged` hanya untuk file yang di-stage. Jangan membiasakan `--no-verify`.

@@ -5,7 +5,7 @@ Masalah MFE hampir selalu ada di batas antar-app. Mulai dari batasnya, bukan dar
 ## Library bersama
 - `@angular/*`, `rxjs`, `@ngrx/*`, dan library UI dibagi sebagai **singleton**. Dua salinan `@angular/core` menimbulkan `inject()` gagal (NG0203) dan
   service "singleton" yang ternyata dua.
-- `strictVersion: true` membuat beda versi gagal terang-terangan, bukan aneh diam-diam. Naikkan versi Angular di host dan remote bersamaan.
+- `strictVersion: true` membuat beda versi gagal terang-terangan; bawaannya untuk singleton `false`, jadi tidak ditolak. (Webpack Module Federation; Native Federation dicek sendiri.) Naikkan versi Angular di host dan remote bersamaan.
 - Entry sekunder (`@angular/common/http`, `@ngrx/signals/entities`) ikut dibagi; ini yang sering terlewat.
 - Dicurigai ada dua salinan → lihat tab Network: apakah chunk Angular termuat dari dua origin?
 

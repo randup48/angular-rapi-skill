@@ -63,6 +63,12 @@ Temuan Sonar yang berulang biasanya bukan soal ceroboh, tapi karena aturannya ba
 - **Bukan pengganti ESLint/Sonar repo**: script ini tidak tahu tipe hasil inferensi dan tidak menghitung duplikasi atau coverage.
 - `node scripts/selftest.mjs [--ts <path>]` **wajib lulus setelah script diubah**.
 
+## Dasar keputusan
+[dasar.md](reference/dasar.md) mencatat sumber tiap aturan, kekuatan buktinya (**A** standar · **B** riset · **C** panduan ahli · **D** pendapat), dan batasnya.
+- Mengusulkan sesuatu yang mengubah hasil → sebut dasarnya dan tingkatnya. Tingkat D ditawarkan sebagai pilihan, tidak disebut aturan.
+- Keputusan baru yang belum ada di sana → cari sumbernya dulu, termasuk yang membantah. Tidak ketemu → bilang terus terang bahwa itu pendapat.
+- Jangan pernah mengarang sumber, angka, atau kutipan.
+
 ## Referensi
 | File | Isi | Baca saat |
 |---|---|---|
